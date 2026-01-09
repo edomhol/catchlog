@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Moyola Catch Log</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <img src="assets/moyola-logo.png" alt="Moyola Logo" class="logo" />
+    <h1>Catch Log</h1>
+  </header>
+
+  <main class="container">
+    <form id="catchForm" class="form">
+      <label>Nearest Town of Catch
+        <input type="text" name="nearestTown" placeholder="Enter the nearest town..." required />
+      </label>
+
+      <label>Fish Type
+        <select name="fishType" required>
+          <option value="">Select fish type...</option>
+          <option>Brown Trout</option>
+          <option>Dollaghan</option>
+          <option>Salmon</option>
+        </select>
+      </label>
+
+      <label>Quantity
+        <select name="quantity" required>
+          <option value="">Select quantity...</option>
+          <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option>
+        </select>
+      </label>
+
+      <label>Total estimated hours fishing
+        <select name="hours" required>
+          <option value="">Select hours...</option>
+          <option value="1">1 hour</option>
+          <option value="2">2 hours</option>
+          <option value="3">3 hours</option>
+          <option value="4">4 hours</option>
+          <option value="5">5 hours</option>
+          <option value="6">6 hours</option>
+          <option value="7">7 hours</option>
+          <option value="8">8 hours</option>
+          <option value="10">10 hours</option>
+          <option value="12">12 hours</option>
+        </select>
+      </label>
+
+      <button type="submit" class="submit-btn">Record Catch</button>
+    </form>
+  </main>
+
+  <script src="catch-log.js"></script>
+</body>
+</html>
